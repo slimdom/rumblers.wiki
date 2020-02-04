@@ -1,1 +1,1 @@
-Welcome to the rumblers wiki!
+Welcome to the Rumblers wiki!
