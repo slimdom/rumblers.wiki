@@ -1,5 +1,3 @@
-# Skills List
-
 ## Combat
 ### Attack
     * Accuracy / "to-hit" modifier
