@@ -23,3 +23,5 @@
     * Hitpoints value, function of all other combat skills
     * Gauges current vital situation
     * Determines life or death
+
+## Non-Combat
