@@ -21,4 +21,7 @@
     * Magical accuracy / "to-hit" modifier
     * Gauges knowledge and control over magical spells
     * Determines which spells can be cast and how frequently
-
+### Health
+    * Hitpoints value, function of all other combat skills
+    * Gauges current vital situation
+    * Determines life or death
