@@ -1,3 +1,12 @@
+- [Combat](#combat)
+  * [Attack](#attack)
+  * [Strength](#strength)
+  * [Defense](#defense)
+  * [Range](#range)
+  * [Magic](#magic)
+  * [Health](#health)
+- [Non-Combat](#non-combat)
+
 ## Combat
 ### Attack
     * Accuracy / "to-hit" modifier
