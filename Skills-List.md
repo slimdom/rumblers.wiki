@@ -6,6 +6,9 @@
   * [Magic](#magic)
   * [Health](#health)
 - [Non-Combat](#non-combat)
+  * [Agility](#agility)
+  * [Bartering](#bartering)
+  * [Perception](#perception)
 
 ## Combat
 ### Attack
@@ -34,3 +37,6 @@
     * Determines life or death
 
 ## Non-Combat
+### Agility
+### Bartering
+### Perception
