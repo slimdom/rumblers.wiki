@@ -1,3 +1,24 @@
 # Skills List
 
 ## Combat
+    ### Attack
+        * Accuracy / "to-hit" modifier
+        * Gauges experience and proficiency with standard melee weapons
+        * Determines which standard melee weapons can be wielded
+    ### Strength
+        * Damage modifier
+        * Gauges physical strength and potential to cause damage
+        * Determines results of physical challenges and which large weapons can be wielded
+    ### Defense
+        * Resilience / "to-miss" modifier
+        * Gauges ability to take or dodge attacks
+        * Determines what armor can be worn
+    ### Range
+        * Ranged accuracy / "to-hit" modifier
+        * Gauges experience and proficiency with ranged weapons
+        * Determines which ranged weapons can be wielded and at what distance
+    ### Magic
+        * Magical accuracy / "to-hit" modifier
+        * Gauges knowledge and control over magical spells
+        * Determines which spells can be cast and how frequently
+
